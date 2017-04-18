@@ -4,3 +4,9 @@ Using **frameLoader** is very simple. In the page containing the iFrame (the par
 
     <script src="/js/windowMessenger.js"></script>
     <script src="/js/frameLoader.js" data-source="frame.html"></script>
+
+In the (child) iFrame page you need to add some code that looks similar to this.
+
+    <script src="/js/windowMessenger.js" trustedorigins="http://parentwindow.domain.com"></script>
+
+The _trustorigins_ is not required if both the parent window and iFrame are on the same domain.
