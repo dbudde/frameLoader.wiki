@@ -15,6 +15,7 @@ The rest of this document covers the following:
 
 * [Dependencies](#dependencies)
 * [Load Options](#load-options)
+* [Example](#example)
 <br />
 
 ## Dependencies
@@ -28,3 +29,7 @@ The rest of this document covers the following:
 * **height** - This is the initial height of the iFrame before it is resized. It can be set using `data-height="50"`.
 * **margin** - This refers to the amount of space that **frameLoader** will apply extra at the bottom of the iFrame height when the actual height cannot be directly determined. It can be set using `data-margin="20"` and it defaults to 20.
 * **source** - This is the source of the iFrame to be created. If source is not present, then no iFrame will be created and the script tag will be removed. It can be set using `data-source="http://cfapplication.com"`.
+<br />
+
+## Example
+An example of the **frameLoader** code can be found in the [code repository](https://github.com/dbudde/frameLoader) under the example directory. You can see a [live example](http://cfapplication.com/projects/frameLoader/example/index.html) by clicking on the link as well.
