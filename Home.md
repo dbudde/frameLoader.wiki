@@ -5,8 +5,15 @@ Using **frameLoader** is very simple. In the page containing the iFrame (the par
     <script src="/js/windowMessenger.js"></script>
     <script src="/js/frameLoader.js" data-source="frame.html"></script>
 
-In the (child) iFrame page you need to add some code that looks similar to this.
+Wherever you place the **frameLoader** script tag, that is where the iFrame will be loaded. In the (child) iFrame page you need to add some code that looks similar to this.
 
     <script src="/js/windowMessenger.js" data-trustedorigins="http://parentwindow.domain.com"></script>
 
 The _data-trustorigins_ is not required if both the parent window and iFrame are on the same domain. To understand more about [Trusted Origins](https://github.com/dbudde/windowMessenger/wiki#trusted-origins), you can read more about them in the [windowMessenger](https://github.com/dbudde/windowMessenger/wiki) project.
+
+* [Dependencies](#dependencies)
+* [Load Options](#load-options)
+<br />
+
+## Dependencies
+**frameLoader** is a jQuery UI widget and is built to work with [windowMessenger](https://github.com/dbudde/windowMessenger) in order to communicate between the parent window and it's iFrame. As such, there are dependencies on jQuery, jQuery UI and [windowMessenger](https://github.com/dbudde/windowMessenger).  jQuery, jQuery UI, and [windowMessenger](https://github.com/dbudde/windowMessenger) must all be loaded in the parent window and in the iFrame. Only the parent window needs to laod the **frameLoader**.
