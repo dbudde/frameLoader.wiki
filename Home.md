@@ -25,7 +25,7 @@ The rest of this document covers the following:
 ## Load Options
 **frameLoader** allows for a few different options to be defined in the script tag.
 
-* **classes** - A class or classes can be added to the generated iFrame by using `data-classes="class1 class2"`.
+* **class** - A class or classes can be added to the generated iFrame by using `data-class="class1 class2"`.
 * **height** - This is the initial height of the iFrame before it is resized. It can be set using `data-height="50"`.
 * **margin** - This refers to the amount of space that **frameLoader** will apply extra at the bottom of the iFrame height when the actual height cannot be directly determined. It can be set using `data-margin="20"` and it defaults to 20.
 * **source** - This is the source of the iFrame to be created. If source is not present, then no iFrame will be created and the script tag will be removed. It can be set using `data-source="http://cfapplication.com"`.
